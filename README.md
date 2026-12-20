@@ -1,8 +1,8 @@
 # HY7 ros2_control
 
 The plugin huayan_ros2_control/HuayanHardware owns the ROS lifecycle, interface handles,
-unit conventions, position target checks and stop requests. The former HuayanSystem name
-is a pluginlib alias. HY7CommanderRos2 owns the primary HRIF connection. HY7FeedbackSession supplies
+unit conventions, position target checks and stop requests.
+HY7CommanderRos2 owns the primary HRIF connection. HY7FeedbackSession supplies
 read-only access on a second BoxID for status monitoring.
 Stage the two Linux SDK inputs as described in external/README.md. The default
 HUAYAN_SDK_ROOT is external/hy7_cpp_examples inside this package. An explicit
@@ -124,8 +124,7 @@ SDK read does not establish the cabinet's internal sensor refresh rate.
 * A non-positive write period faults position control.
 
 For diagnostics, `hardware_async_io:=false` runs all queries inline on one
-connection, without the independent guard or its freshness checks. The old
-`hardware_parallel_read` and `hardware_feedback_rate` options have been retired.
+connection, without the independent guard or its freshness checks.
 The supplied HY7 OCS2 configurations use `cached_ob_state: false` to preserve
 measured joint positions in the observation.
 

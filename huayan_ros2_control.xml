@@ -2,7 +2,4 @@
   <class name="huayan_ros2_control/HuayanHardware" type="huayan_ros2_control::HuayanHardware" base_class_type="hardware_interface::SystemInterface">
     <description>HY7 single and dual arm feedback and position control</description>
   </class>
-  <class name="huayan_ros2_control/HuayanSystem" type="huayan_ros2_control::HuayanHardware" base_class_type="hardware_interface::SystemInterface">
-    <description>Compatibility alias for existing HY7 configurations</description>
-  </class>
 </library>
