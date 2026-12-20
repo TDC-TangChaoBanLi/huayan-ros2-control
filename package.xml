@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>huayan_ros2_control</name>
+  <version>0.1.0</version>
+  <description>FA HY7 single and dual arm hardware interface.</description>
+  <maintainer email="fiveages@example.com">FiveAges</maintainer>
+  <license>Proprietary</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>hardware_interface</depend>
+  <depend>pluginlib</depend>
+  <depend>rclcpp</depend>
+  <depend>rclcpp_lifecycle</depend>
+  <test_depend>ament_cmake_gtest</test_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>
